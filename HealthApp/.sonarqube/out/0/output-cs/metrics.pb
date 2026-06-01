@@ -1,99 +1,0 @@
-q
-^C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Service\Interface\IPatientService.csr	
-v
-cC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Service\Interface\IHealthRecordService.csr	
-r
-]C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Service\Interface\IDoctorService.csr	
-Å
-bC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Service\Interface\IAppointmentService.csr	
-¨
-XC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Service\Impl\PatientService.cs 8r4	
- "#%&')*+,-/012356789;<=>xÇ"')+/357;ª
-]C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Service\Impl\HealthRecordService.cs 8r;	
- !"#$%&'()*+,./0123456789;<>@ABCDxÇ"#$')+34578;>AÀ
-WC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Service\Impl\DoctorService.cs 8rJ	
- "$%'()+,-./0235678:;<>?@ABDEFGIJMNOQRSTUWXYZ[\xÇ"$)+-/568;@ADFIOQSW˛
-\C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Service\Impl\AppointmentService.csI 
-88jDV¸Éär«	 !"$%&'(*+,-.345678:;=>?@ABEFGHIJKLMOPQRSWXYZ[\]^_abcdeghijklmnopqrtuvwxz{|}ÅÉÖÜäåçèêëíìîñóòôõúûü°¢£§¶ß®©™¨≠Æ∞±≤≥¥∂∑π∫ªΩæø¿¬√≈∆«»… ÀÃÕŒœ–—“”‘’÷◊ÿŸ⁄€‹›ﬂ‡·‚‰ÂÊÁËÈÍÎÏÌÔÒÚÛıˆ¯˘˙˚˝˛ˇÄÅÑÖÜáàãåçéèêëíìîóòôöùûü†°£§¶ß®©™´¨≠ÆØ∞±≤≥¥µ∂∏π∫ªΩæø¿¡√ƒ≈∆«»… ÀÃÕŒœ–—”‘’÷x#Çæ $&*,358;=?FGIKMOQXY[]_achijlmoqrtv}äåîñòõû°£¶®Æ∞≤∂ªΩø¬… ÀÕœ—“⁄‹ﬂ·‰ÂÊÁËÈÍÎÏÔÒı˝ˇÑÜåçéêíìòùü£©™´≠ÆØ±≥µªΩø√ƒ∆…ÀŒ–”x
-dC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Repository\Interface\IPatientRepository.csr	
-{
-iC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Repository\Interface\IHealthRecordRepository.csr	
-w
-cC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Repository\Interface\IDoctorRepository.csr	
-{
-hC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Repository\Interface\IAppointmentRepository.csr	
-Ø
-^C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Repository\Impl\PatientRepository.cs 8r0
- !#$%&()*+-./0124567xÇ %&(*-./0124é
-cC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Repository\Impl\HealthRecordRepository.cs 8r	
-Ç•
-]C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Repository\Impl\DoctorRepository.cs
- 8r+	
- "#%&'(*+,-/1234xÇ "'(*,/1§
-JC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Models\Doctor.cs	 8r>	
- "$%&'()*+,-./0123456789:;<=>?@BCDEFxÇ&256;?@C¥
-DC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Program.cs98r<	
- "$%()*,-./01245789:;=>?ABDEFGHIKLxÇ% "$%(*,-./012457:;>?BEFG√
-KC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Models\Patient.cs 8rQ	
- !"#$%&'()*+,-./012356789:;<>?@BCDEFGHIJKLMNOPQRSTUxÇ"#),-2369:@BDFJOÇ
-QC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Models\HealthRecords.cs 8r	
- !"#$Çì
-bC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Repository\Impl\AppointmentRepository.cs 8r	
-Ç•
-OC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Models\Appointment.cs 8r9	
- !"#$%'()*+,-./0123456789:;<=xÇ#%',.356§	
-NC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Menus\PatientMenu.cs¥ 88r¸	 !"#$&'()*+,-./0145789:;=>?ABCEFGIJKMNOQRSUVXYZ[\]^`abcdfhjklmnopqstuvxz{|}~ÄÇÉÑÖÜàâäãåçéèêìïñóòöùûü°¢£§•¶ß®©™¨≠ÆØ∞±≤≥¥µπ∫ªºæ¡√ƒ∆«»…ÀÃŒœ–—“”‘’÷◊ÿŸ⁄›ﬁﬂ‡‚„‰ÁËÈÏÌÚÛÙˆ˜¯˙¸˝˛ˇÄÅÇÉÑÖàâäãåçèêîñóòôöõúûü°¢£§•¶ß®©™´¨≠ÆØ∞±≤≥¥µ∂∑∏π∫ªºΩæø¿¡¬√≈«»…ÀÃÕŒœ—“”’÷◊ÿŸ⁄‹›ﬁﬂ‡·‚„ÂÊÁÈÍÎÏÓÚÛÙıˆ˜˘˙˚¸˝˛ˇÄÅÇÑÖÜàâäãåçéèêëíìîïóòôöúû†¢£§•¶ß®©™´¨ÆØ∞≤≥¥µ∑πªºΩæ¿¡¬√≈∆»… ÀÃÕŒ–“”‘’÷◊ÿŸ⁄€›ﬁﬂ‡·„‰ÂÁËÈÍÎÌÔÒÚÛıˆ˜˙˚¸˝˛ˇÄÅÉÖÜáàâãåéèêëíìîïñóôõúûüx>Ç∆"$&'()*+,-./01457:;>?BCFGJKNORSVYZ\dfhjkouv~ÄÇÑÖàäèöû°£®™¨≥æ¡ƒ∆À—’Ÿ‰ËÏÌÛˆ¯˙¸ˇÄÉÑàäåèîóû°¢¶ß´¨∞±µ∂∫æ¬…ÀÕŒ—”’◊Ÿ‹ÂÁÈÎÓÚÛıˆ˘˝ˇÅÖàäãåçéìúû†¢¶™≤¥∑πªΩ¿¬≈∆»ÃŒ–“’÷Ÿ⁄›ﬂ‡„ÈÎÌÔÚıˇÅÉÖáàãåéìïñóôv
-`C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\SlotAlreadyOverException.cs 8r	
-Ê	
-MC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Menus\DoctorMenu.cs≈ 8>r§	
-!#%')+-/1456789:;<=>?@CEGIKMORTVY[]_aceghkmoqsuy{}ÅÉÖáâäãåçéèêëíîïñóòôöõúùü°¢£•¶ß®©™´¨ÆØ∞±≤≥¥µ∑∏π∫ºΩæø¿¡¬√ƒ≈∆«»… ÀÕœ–“”‘÷◊ÿŸ⁄€›ﬁ‡·‚‰ÂÊÁËÍÎÌÓÔÒÚÛÙı˜¯˘˙¸˝ˇÄÅÇÉÖÜáäãåçéëíìîïóöúùûü†¢£§•¶®©™´¨ÆØ∞±≤¥µ∂∑∏πªºΩæø¡¬√ƒ≈«»… ÀÕœ—“”‘’÷◊⁄€‹›ﬁﬂ‡·„ÂÊËÈÎÌÓÔÒÚÛÙıˆ˜¯˘˙˚¸˝˛ˇÅÇÉÑÖÜáàäåçèêíîïñòôöúùûü†¢£§•¶®©´≠ÆØ∞±≤≥µ∂∑∏π∫ªºæ¿¡√ƒ∆»… ÀÃÕŒœ–—”‘’÷◊Ÿ⁄€›ﬂ‡‚„ÂÊÁËÈÎÏÌÓÔÒÚÛÙˆ˜¯˘˙¸˝˛ÄÇÉÖÜàâãåçéèêëíìïóòôöõùûü°£§¶ß©´¨≠Ø±≤¥µ∑π∫ªºΩæø¿¡¬√ƒ≈∆«»… ÀÃÕŒxBÇ·!#%-1456789:;<=>?@CEGMOTV[]acghmosu{}Éáâãíñòõü°•ß™Æ∞≥∑ºΩ¡…ÀÕœ–“÷Ÿ€›ﬁ‡ÊËÍÎÌÛı˜˘¸˝ˇÄÇÖëìóöúûü¢§•®™´Æ∞±∂∑∏ªΩ¡√«…Õœ—’ﬂ·„ÂÊËÎÌÒı˘˝Üàäåçèîñòúûü¢§•®´≠±∫ºæ¿¡√∆» œŸ€›ﬂ‡‚ÂËÈÎÌÚ¸˛ÄÇÉÖàãçíùü°£§¶´≠Ø±≤¥∑πΩ¡≈ Àv
-`C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\PatientNotFoundException.cs 8r	
-p
-YC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\PastDateException.cs 8r	
-|
-hC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\NoHealthRecordAvailableException.cs 8r
-	
-x
-dC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\NoDoctorsRegisteredException.cs 8r
-	
-x
-dC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\NoPatientRegisteredException.cs 8r
-	
-x
-dC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\NoAppointmentsFoundException.cs 8r
-	
-p
-\C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\InvalidSlotException.cs 8r
-	
-w
-aC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\InvalidDateRangeException.cs 8r	
-y
-bC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\DoctorUnavailableException.cs 8r	
-s
-_C:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\DoctorNotFoundException.cs 8r
-	
-x
-dC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\AppointmentNotFoundException.cs 8r
-	
-{
-dC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\AppointmentConflictException.cs 8r	
-Ä
-lC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\AppointmentAlreadyConfirmedException.cs 8r
-	
-Ä
-lC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\AppointmentAlreadyCompletedException.cs 8r
-	
-Ä
-lC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Exceptions\AppointmentAlreadyCancelledException.cs 8r
-	
-ñ
-PC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Databases\PatientDb.cs 8r5	
- !"#$%&'()*+,-./0123456Ç%/j
-UC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Databases\HealthRecordDb.cs 8r	
-ô
-OC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Databases\DoctorDb.cs 8r9	
- !"#$%&'()*+,-./0123456789:Ç&1i
-TC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Databases\AppointmentDb.cs 8r	
-j
-PC:\Users\310507\project\Main_HAP_Pod1\HealthApp\HealthApp\Constants\TimeSlots.csr	
-
